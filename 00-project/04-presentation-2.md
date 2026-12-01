@@ -27,7 +27,7 @@ Projektazonosító: 2026-NP-03
 
 # A specifikáció összefoglalása (1/3)
 
- - A projekt célja egy nagy kiterjedésű, procedurálisan generált terep valós idejű megjelenítésére alkalmas technikai demonstrátor elkészítése Godot játékmotorban.
+ - A projekt célja egy nagy kiterjedésű, procedurálisan generált terep valós idejű megjelenítésére alkalmas technikai demonstrátor elkészítése.
 
  - A világ kisebb egységekre, úgynevezett chunkokra oszlik. Ezek betöltése, frissítése és eltávolítása a kamera pozíciója alapján, dinamikusan történik, így a rendszernek nem szükséges a teljes terepet egyszerre memóriában tartania.
 
@@ -80,7 +80,7 @@ A generálásnak fokozatosan vagy aszinkron módon kell történnie annak érdek
 5. A felhasználó megfigyelheti a terep megjelenítését, valamint a különböző részletességű blokkok közötti átmeneteket.
 6. A rendszer rögzíti a generáláshoz és a megjelenítéshez kapcsolódó teljesítményadatokat.
 7. A felhasználó másik generálási módszert választ, majd azonos feltételek mellett megismétli a folyamatot.
-8. A két módszer eredményei összehasonlíthatók a generálási idő, a CPU- és memóriahasználat, a geometria mérete és a vizuális minőség alapján.
+8. A két módszer eredményei összehasonlíthatók a generálási idő, a CPU- és memóriahasználat és a vizuális minőség alapján.
 
 ---
 
@@ -91,11 +91,11 @@ A generálásnak fokozatosan vagy aszinkron módon kell történnie annak érdek
 ### Fő követelmények
 
 - Dinamikus, kamera-alapú chunkkezelés.
-- Determinisztikus terepgenerálás, azonos beállítások és koordináták esetén reprodukálható eredménnyel.
 - Saját LOD-kiválasztási mechanizmus.
 - A különböző részletességű szomszédos chunkok közötti folytonosság kezelése.
 - Fokozatos vagy aszinkron generálás.
 - Reprodukálható, azonos feltételek mellett elvégezhető teljesítménymérések.
+- (Determinisztikus terepgenerálás, azonos beállítások és koordináták esetén reprodukálható eredménnyel.)
 
 ---
 
