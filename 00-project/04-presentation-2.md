@@ -45,7 +45,6 @@ Projektazonosító: 2026-NP-03
 
 - Generálási és frissítési idő.
 - CPU- és memóriahasználat.
-- A létrehozott geometria mérete.
 - Vizuális minőség és a szomszédos chunkok közötti folytonosság.
 
 ---
